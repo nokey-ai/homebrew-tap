@@ -6,25 +6,25 @@ cask "nokey" do
     end
   end
 
-  version "0.11.4"
+  version "0.11.5"
 
   on_macos do
     on_arm do
-      sha256 "7506338fc2ca5ccfbbb4fe64d203f335b2fcb983337f3ee2c33b61e2f7058353"
+      sha256 "36ee3fdd122d8f906a252530a4ecd6b4f8b322182fbc2e01d4f3192bb3b18a31"
       url "https://github.com/nokey-ai/nokey/releases/download/v#{version}/nokey_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b992265e1ee778ac6e9645ec5608a3b8aeffa86b8714f95ec49e0b3ee113c278"
+      sha256 "e8d463d4d2a5b58452e649be5761766bb148fa2bba4fafab6f40a2125628d2e0"
       url "https://github.com/nokey-ai/nokey/releases/download/v#{version}/nokey_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "77e771764c9c08140106dd7546db39baab713d75f7504cd37774e732feff55e2"
+      sha256 "7a820f598e8abfaef6d8f2b27239025db3661160bc1fcb717bd46c835eda76c4"
       url "https://github.com/nokey-ai/nokey/releases/download/v#{version}/nokey_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "9045e5fd632e5241d59bb47ee3db125cd446a17b62d0f6760a830256edbe70e8"
+      sha256 "96999fe62aa7369ebd4560366407d84d548a40f6b825b3159251f0a880796be0"
       url "https://github.com/nokey-ai/nokey/releases/download/v#{version}/nokey_#{version}_linux_amd64.tar.gz"
     end
   end
